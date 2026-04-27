@@ -1,0 +1,22 @@
+part of 'chat_cubit.dart';
+
+abstract class ChatState extends Equatable {
+  const ChatState();
+}
+
+class ChatInitial extends ChatState {
+  @override
+  List<Object> get props => [];
+}
+
+class ChatLoading extends ChatState {
+  @override
+  List<Object> get props => [];
+}
+
+class ChatLoaded extends ChatState {
+  final dynamic chat;
+  const ChatLoaded(this.chat);
+  @override
+  List<Object> get props => [chat];
+}

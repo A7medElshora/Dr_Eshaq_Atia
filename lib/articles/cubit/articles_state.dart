@@ -1,0 +1,18 @@
+part of 'articles_cubit.dart';
+
+@immutable
+abstract class ArticlesState {}
+
+class ArticlesInitial extends ArticlesState {}
+
+class ArticlesLoading extends ArticlesState {}
+
+class ArticlesSuccess extends ArticlesState {
+  final List<ArticleModel> articles;
+
+  ArticlesSuccess({
+    required this.articles,
+  });
+}
+
+class ArticlesFailure extends ArticlesState {}

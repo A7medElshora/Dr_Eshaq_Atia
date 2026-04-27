@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307305626014",
+    "project_id": "dr-ishak-atia",
+    "storage_bucket": "dr-ishak-atia.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307305626014:android:c93b5a19630750fcc1fe8f",
+        "android_client_info": {
+          "package_name": "com.tabibsoft.hesham.hadeer.dr_eshaq_atia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1dS8dVmseFBiPprRyq5E5enmRDVkConM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
